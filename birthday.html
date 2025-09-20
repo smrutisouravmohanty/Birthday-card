@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Happy Birthday Sir!!!</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <style>
+    /* Page layout */
+    html,body {
+      height:100%;
+      margin:0;
+      font-family: "Segoe UI", Roboto, Arial, sans-serif;
+      background: linear-gradient(180deg,#fff7e6 0%, #ffe6f0 100%);
+      display:flex;
+      align-items:center;
+      justify-content:center;
+    }
+
+    /* Card */
+    .card {
+      width: min(920px, 95%);
+      background: rgba(255,255,255,0.95);
+      border-radius:18px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.12);
+      padding: 36px;
+      text-align:center;
+      position:relative;
+      overflow:hidden;
+    }
+
+    h1 {
+      margin: 0 0 8px 0;
+      font-size: 3rem;
+      color: #d35400;
+      letter-spacing: 1px;
+    }
+
+    p.lead {
+      margin: 0 0 20px;
+      color:#2c3e50;
+      font-size:1.15rem;
+    }
+
+    img.cake {
+      width:260px;
+      border-radius:12px;
+      margin: 18px 0;
+      box-shadow:0 6px 18px rgba(0,0,0,0.12);
+    }
+
+    /* Balloon decorations (pure CSS) */
+    .balloon {
+      width:60px;
+      height:80px;
+      border-radius: 60% 60% 50% 50%;
+      position:absolute;
+      bottom:-10%;
+      opacity:0.95;
+      transform-origin:center bottom;
+      animation: float 4s ease-in-out infinite;
+    }
+    .balloon::after{
+      content:"";
+      width:2px;
+      height:80px;
+      background:rgba(0,0,0,0.08);
+      position:absolute;
+      left:50%;
+      top:100%;
+      transform:translateX(-50%);
+    }
+    .b1 { background: linear-gradient(180deg,#ff6b6b,#ff9aa2); left:6%; animation-delay:0s; }
+    .b2 { background: linear-gradient(180deg,#6bc1ff,#9ad6ff); left:26%; animation-delay:0.9s; width:48px;height:68px; }
+    .b3 { background: linear-gradient(180deg,#ffd76b,#ffe5a8); right:24%; animation-delay:0.4s; }
+    .b4 { background: linear-gradient(180deg,#b39cff,#d3c7ff); right:6%; animation-delay:1.2s; transform-origin:center bottom; }
+
+    @keyframes float {
+      0%   { transform: translateY(0) rotate(-3deg); }
+      50%  { transform: translateY(-28px) rotate(3deg); }
+      100% { transform: translateY(0) rotate(-3deg); }
+    }
+
+    /* Confetti (simple squares) */
+    .confetti {
+      position:absolute;
+      top:0; left:0; right:0; height:0;
+      pointer-events:none;
+    }
+    .confetti span{
+      position:absolute;
+      width:10px; height:14px;
+      opacity:0.9;
+      transform: translateY(-20px);
+      animation: drop 2.6s linear infinite;
+      border-radius:2px;
+    }
+    @keyframes drop {
+      0% { transform: translateY(-10vh) rotate(0deg); opacity:1; }
+      70% { opacity:1; }
+      100% { transform: translateY(110vh) rotate(360deg); opacity:0; }
+    }
+
+    /* footer */
+    .from {
+      margin-top:18px;
+      color:#666;
+      font-size:0.95rem;
+    }
+
+    /* responsive */
+    @media (max-width:520px){
+      h1 { font-size:2rem; }
+      img.cake { width:200px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <!-- Balloons -->
+    <div class="balloon b1"></div>
+    <div class="balloon b2"></div>
+    <div class="balloon b3"></div>
+    <div class="balloon b4"></div>
+
+    <!-- Confetti pieces (random positions) -->
+    <div class="confetti" aria-hidden="true">
+      <span style="left:6%; background:#ff6b6b; animation-delay:0.1s;"></span>
+      <span style="left:18%; background:#ffd76b; animation-delay:0.4s; width:8px;height:12px;"></span>
+      <span style="left:28%; background:#6bc1ff; animation-delay:0.2s;"></span>
+      <span style="left:40%; background:#b39cff; animation-delay:0.6s;"></span>
+      <span style="left:54%; background:#ff9aa2; animation-delay:0.15s;"></span>
+      <span style="left:66%; background:#9ad6ff; animation-delay:0.5s;"></span>
+      <span style="left:78%; background:#ffe5a8; animation-delay:0.3s;"></span>
+      <span style="left:88%; background:#c6f6d5; animation-delay:0.8s;"></span>
+    </div>
+
+    <h1>🎉 Happy Birthday Sir!!! 🎂</h1>
+    <p class="lead">Wishing you a day full of love, laughter, and wonderful memories.</p>
+
+    <!-- Image (external) - you may replace the URL with any image you like -->
+  <img src="IMG_9489" alt="Raj Kothiyal" >
+ </div>
+</body>
+</html>
